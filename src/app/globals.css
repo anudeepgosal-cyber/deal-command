@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import 'leaflet/dist/leaflet.css';
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e2530;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2a3040;
+}
+
+/* Selection */
+::selection {
+  background: rgba(193, 127, 78, 0.3);
+  color: #e2e4e9;
+}
+
+/* Focus ring */
+*:focus-visible {
+  outline: 1px solid #c17f4e;
+  outline-offset: 1px;
+  border-radius: 2px;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow: hidden;
+}
+
+/* Leaflet dark theme overrides */
+.leaflet-dark-tooltip {
+  background: #131720 !important;
+  border: 1px solid #1a1f2a !important;
+  color: #c8ccd4 !important;
+  font-size: 10px !important;
+  font-family: Inter, sans-serif !important;
+  padding: 4px 8px !important;
+  border-radius: 4px !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.4) !important;
+}
+.leaflet-dark-tooltip::before {
+  border-top-color: #1a1f2a !important;
+}
+.leaflet-container {
+  background: #080a0f !important;
+}
+.leaflet-control-zoom a {
+  background: #131720 !important;
+  color: #5a6170 !important;
+  border-color: #1a1f2a !important;
+}
+.leaflet-control-zoom a:hover {
+  background: #161b24 !important;
+  color: #c17f4e !important;
+}
